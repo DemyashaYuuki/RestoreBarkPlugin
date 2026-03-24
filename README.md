@@ -23,19 +23,6 @@
 - показывает эффект использования костной муки
 - есть permission: `restorebark.use`
 
-## Сборка
-
-Нужен **Java 21**.
-
-```bash
-mvn clean package
-```
-
-Готовый jar появится в папке:
-
-```bash
-target/restorebark-1.0.0.jar
-```
 
 ## Установка
 
