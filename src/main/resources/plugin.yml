@@ -1,0 +1,10 @@
+name: RestoreBark
+version: '1.0.0'
+main: pro.edenworld.restorebark.RestoreBarkPlugin
+api-version: '1.21.10'
+authors: [Demyasha, OpenAI]
+description: Restores bark on stripped logs, wood, stems, hyphae, and bamboo using bone meal.
+permissions:
+  restorebark.use:
+    description: Allows using bone meal to restore bark.
+    default: true
